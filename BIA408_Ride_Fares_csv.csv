@@ -1,0 +1,301 @@
+﻿Quote_ID,Collector,Date,Time,Hour_0_23,Day,App,Ride_Category,Pickup_Area,Dropoff_Area,Distance_km,Fare_PKR
+SYN001,Member 1,2026-12-01,12:30,12,Tuesday,Yango,Economy,Johar Town,Liberty Market,7.4,360
+SYN002,Member 1,2026-12-01,19:00,19,Tuesday,Yango,Economy,DHA Phase 5,Gulberg,10.8,620
+SYN003,Member 1,2026-12-01,15:30,15,Tuesday,Yango,Economy,Model Town,Packages Mall,7.5,400
+SYN004,Member 1,2026-12-01,21:10,21,Tuesday,inDrive,Economy,Bahria Town,Johar Town,18.6,850
+SYN005,Member 1,2026-12-01,13:20,13,Tuesday,inDrive,Economy,Liberty Market,Lahore Railway Station,6.3,400
+SYN006,Member 1,2026-12-01,09:20,9,Tuesday,inDrive,Economy,Wapda Town,MM Alam Road,13.5,850
+SYN007,Member 1,2026-12-01,08:50,8,Tuesday,Yango,Economy,Garden Town,Emporium Mall,9.8,580
+SYN008,Member 1,2026-12-01,09:40,9,Tuesday,Yango,Standard,Valencia,Gulberg,15.5,1050
+SYN009,Member 1,2026-12-01,07:30,7,Tuesday,Yango,Standard,Iqbal Town,DHA Phase 6,18,1030
+SYN010,Member 1,2026-12-01,12:00,12,Tuesday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.7,590
+SYN011,Member 1,2026-12-02,12:00,12,Wednesday,inDrive,Standard,Johar Town,Liberty Market,9.1,560
+SYN012,Member 1,2026-12-02,19:50,19,Wednesday,inDrive,Standard,DHA Phase 5,Gulberg,10.2,700
+SYN013,Member 1,2026-12-02,08:10,8,Wednesday,Yango,Standard,Model Town,Packages Mall,7.1,480
+SYN014,Member 1,2026-12-02,09:00,9,Wednesday,Yango,Standard,Bahria Town,Johar Town,17.8,1130
+SYN015,Member 1,2026-12-02,20:00,20,Wednesday,Yango,Economy,Liberty Market,Lahore Railway Station,6.9,400
+SYN016,Member 1,2026-12-02,08:50,8,Wednesday,inDrive,Economy,Wapda Town,MM Alam Road,13.5,830
+SYN017,Member 1,2026-12-02,10:00,10,Wednesday,inDrive,Economy,Garden Town,Emporium Mall,8.7,460
+SYN018,Member 1,2026-12-02,13:10,13,Wednesday,inDrive,Economy,Valencia,Gulberg,15.2,810
+SYN019,Member 1,2026-12-02,12:00,12,Wednesday,Yango,Economy,Iqbal Town,DHA Phase 6,18,940
+SYN020,Member 1,2026-12-02,07:10,7,Wednesday,Yango,Economy,Thokar Niaz Baig,Model Town,10.6,620
+SYN021,Member 1,2026-12-03,13:50,13,Thursday,Yango,Economy,Johar Town,Liberty Market,8,450
+SYN022,Member 1,03/12/2026,07:40,7,Thursday,inDrive,Standard,DHA Phase 5,Gulberg,10.4,620
+SYN023,Member 1,2026-12-03,18:00,18,Thursday,inDrive,Standard,Model Town,Packages Mall,6.9,540
+SYN024,Member 1,2026-12-03,20:10,20,Thursday,inDrive,Standard,Bahria Town,Johar Town,18.8,1040
+SYN025,Member 1,2026-12-03,08:40,8,Thursday,Yango,Standard,Liberty Market,Lahore Railway Station,6.4,530
+SYN026,Member 1,2026-12-03,20:00,20,Thursday,Yango,Standard,Wapda Town,MM Alam Road,12.8,670
+SYN027,Member 1,2026-12-03,12:30,12,Thursday,Yango,Standard,Garden Town,Emporium Mall,8.7,590
+SYN028,Member 1,2026-12-03,09:20,9,Thursday,inDrive,Standard,Valencia,Gulberg,16.1,1090
+SYN029,Member 1,2026-12-03,21:50,21,Thursday,inDrive,Economy,Iqbal Town,DHA Phase 6,17.4,760
+SYN030,Member 1,2026-12-03,15:00,15,Thursday,inDrive,Economy,Thokar Niaz Baig,Model Town,10.5,560
+SYN031,Member 1,2026-12-04,20:40,20,Friday,Yango,Economy,Johar Town,Liberty Market,7.6,470
+SYN032,Member 1,2026-12-04,09:00,9,Friday,Yango,Economy,DHA Phase 5,Gulberg,10.4,590
+SYN033,Member 1,2026-12-04,15:00,15,Friday,Yango,Economy,Model Town,Packages Mall,8.1,460
+SYN034,Member 1,2026-12-04,18:30,18,Friday,inDrive,Economy,Bahria Town,Johar Town,17.2,950
+SYN035,Member 1,2026-12-04,10:10,10,Friday,inDrive,Economy,Liberty Market,Lahore Railway Station,6.8,370
+SYN036,Member 1,2026-12-04,09:00,9,Friday,inDrive,Standard,Wapda Town,MM Alam Road,13.5,900
+SYN037,Member 1,2026-12-04,15:20,15,Friday,Yango,Standard,Garden Town,Emporium Mall,8.1,510
+SYN038,Member 1,2026-12-04,08:10,8,Friday,Yango,Standard,Valencia,Gulberg,15.1,990
+SYN039,Member 1,2026-12-04,17:10,17,Friday,Yango,Standard,Iqbal Town,DHA Phase 6,17.3,990
+SYN040,Member 1,2026-12-04,17:40,17,Friday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.5,660
+SYN041,Member 1,2026-12-05,10:10,10,Saturday,inDrive,Standard,Johar Town,Liberty Market,8.8,520
+SYN042,Member 1,2026-12-05,21:40,21,Saturday,inDrive,Standard,DHA Phase 5,Gulberg,10.4,650
+SYN043,Member 1,2026-12-05,12:20,12,Saturday,Yango,Economy,Model Town,Packages Mall,8.1,450
+SYN044,Member 1,2026-12-05,10:50,10,Saturday,Yango,Economy,Bahria Town,Johar Town,19.2,1020
+SYN045,Member 1,2026-12-05,21:00,21,Saturday,Yango,Economy,Liberty Market,Lahore Railway Station,6.8,400
+SYN046,Member 1,2026-12-05,07:30,7,Saturday,inDrive,Economy,Wapda Town,MM Alam Road,14,660
+SYN047,Member 1,2026-12-05,13:20,13,Saturday,inDrive,Economy,Garden Town,Emporium Mall,9.6,560
+SYN048,Member 1,2026-12-05,20:30,20,Saturday,inDrive,Economy,Valencia,Gulberg,15.5,830
+SYN049,Member 1,2026-12-05,17:10,17,Saturday,Yango,Economy,Iqbal Town,DHA Phase 6,18.4,1060
+SYN050,Member 1,2026-12-05,16:00,16,Saturday,Yango,Standard,Thokar Niaz Baig,Model Town,10.6,680
+SYN051,Member 1,2026-12-06,10:30,10,Sunday,Yango,Standard,Johar Town,Liberty Market,8.3,560
+SYN052,Member 1,2026-12-06,12:20,12,Sunday,inDrive,Standard,DHA Phase 5,Gulberg,10,670
+SYN053,Member 1,2026-12-06,07:50,7,Sunday,inDrive,Standard,Model Town,Packages Mall,6.9,400
+SYN054,Member 1,2026-12-06,20:00,20,Sunday,inDrive,Standard,Bahria Town,Johar Town,18.3,930
+SYN055,Member 1,2026-12-06,08:20,8,Sunday,Yango,Standard,Liberty Market,Lahore Railway Station,6.9,480
+SYN056,Member 1,2026-12-06,10:00,10,Sunday,Yango,Standard,Wapda Town,MM Alam Road,13.3,900
+SYN057,Member 1,2026-12-06,17:30,17,Sunday,Yango,Economy,Garden Town,Emporium Mall,8.7,530
+SYN058,Member 1,2026-12-06,13:00,13,Sunday,inDrive,Economy,Valencia,Gulberg,15.2,730
+SYN059,Member 1,2026-12-06,21:50,21,Sunday,inDrive,Economy,Iqbal Town,DHA Phase 6,17.4,800
+SYN060,Member 1,2026-12-06,20:50,20,Sunday,inDrive,Economy,Thokar Niaz Baig,Model Town,11.1,560
+SYN061,Member 1,2026-12-07,21:10,21,Monday,Yango,Economy,Johar Town,Liberty Market,7.9,350
+SYN062,Member 1,2026-12-07,07:20,7,Monday,Yango,Economy,DHA Phase 5,Gulberg,10.2,560
+SYN063,Member 1,2026-12-07,18:30,18,Monday,Yango,Economy,Model Town,Packages Mall,7.5,500
+SYN064,Member 1,2026-12-07,16:50,16,Monday,inDrive,Standard,Bahria Town,Johar Town,17.8,1060
+SYN065,Member 1,2026-12-07,13:10,13,Monday,inDrive,Standard,Liberty Market,Lahore Railway Station,7.6,410
+SYN066,Member 1,2026-12-07,09:40,9,Monday,inDrive,Standard,Wapda Town,MM Alam Road,13.4,900
+SYN067,Member 1,2026-12-07,09:40,9,Monday,Yango,Standard,Garden Town,Emporium Mall,8.5,600
+SYN068,Member 1,2026-12-07,20:30,20,Monday,Yango,Standard,Valencia,Gulberg,15.5,960
+SYN069,Member 1,2026-12-07,15:40,15,Monday,Yango,Standard,Iqbal Town,DHA Phase 6,17.2,1050
+SYN070,Member 1,2026-12-07,19:40,19,Monday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.8,690
+SYN071,Member 1,2026-12-08,10:30,10,Tuesday,inDrive,Economy,Johar Town,Liberty Market,8.3,450
+SYN072,Member 1,2026-12-08,21:00,21,Tuesday,inDrive,Economy,DHA Phase 5,Gulberg,10.3,560
+SYN073,Member 1,2026-12-08,12:40,12,Tuesday,Yango,Economy,Model Town,Packages Mall,7.3,460
+SYN074,Member 1,2026-12-08,09:10,9,Tuesday,Yango,Economy,Bahria Town,Johar Town,18.7,1210
+SYN075,Member 1,2026-12-08,19:50,19,Tuesday,Yango,Economy,Liberty Market,Lahore Railway Station,6.6,470
+SYN076,Member 1,2026-12-08,13:50,13,Tuesday,inDrive,Economy,Wapda Town,MM Alam Road,12.8,620
+SYN077,Member 1,2026-12-08,13:50,13,Tuesday,inDrive,Economy,Garden Town,Emporium Mall,9.1,470
+SYN078,Member 1,2026-12-08,16:40,16,Tuesday,inDrive,Standard,Valencia,Gulberg,15.9,830
+SYN079,Member 1,2026-12-08,08:40,8,Tuesday,Yango,Standard,Iqbal Town,DHA Phase 6,17.4,1110
+SYN080,Member 1,2026-12-08,12:50,12,Tuesday,Yango,Standard,Thokar Niaz Baig,Model Town,11.8,620
+SYN081,Member 1,2026-12-09,08:10,8,Wednesday,Yango,Standard,Johar Town,Liberty Market,9.5,680
+SYN082,Member 1,2026-12-09,16:20,16,Wednesday,inDrive,Standard,DHA Phase 5,Gulberg,10.1,560
+SYN083,Member 1,2026-12-09,13:30,13,Wednesday,inDrive,Standard,Model Town,Packages Mall,7.5,510
+SYN084,Member 1,2026-12-09,09:00,9,Wednesday,inDrive,Standard,Bahria Town,Johar Town,17.8,1100
+SYN085,Member 1,2026-12-09,09:30,9,Wednesday,Yango,Economy,Liberty Market,Lahore Railway Station,6.4,440
+SYN086,Member 1,2026-12-09,07:10,7,Wednesday,Yango,Economy,Wapda Town,MM Alam Road,12.9,640
+SYN087,Member 1,2026-12-09,17:30,17,Wednesday,Yango,Economy,Garden Town,Emporium Mall,8.5,510
+SYN088,Member 1,2026-12-09,09:50,9,Wednesday,inDrive,Economy,Valencia,Gulberg,14.6,710
+SYN089,Member 1,2026-12-09,19:20,19,Wednesday,inDrive,Economy,Iqbal Town,DHA Phase 6,16.8,940
+SYN090,Member 1,2026-12-09,19:10,19,Wednesday,inDrive,Economy,Thokar Niaz Baig,Model Town,10.8,560
+SYN091,Member 1,2026-12-10,16:30,16,Thursday,Yango,Economy,Johar Town,Liberty Market,8.7,460
+SYN092,Member 1,2026-12-10,10:00,10,Thursday,Yango,Standard,DHA Phase 5,Gulberg,9.5,590
+SYN093,Member 1,2026-12-10,12:30,12,Thursday,Yango,Standard,Model Town,Packages Mall,7.2,500
+SYN094,Member 1,2026-12-10,18:00,18,Thursday,inDrive,Standard,Bahria Town,Johar Town,18.4,1130
+SYN095,Member 1,2026-12-10,20:50,20,Thursday,inDrive,Standard,Liberty Market,Lahore Railway Station,6.8,420
+SYN096,Member 1,2026-12-10,21:30,21,Thursday,inDrive,Standard,Wapda Town,MM Alam Road,12.9,750
+SYN097,Member 1,2026-12-10,17:00,17,Thursday,Yango,Standard,Garden Town,Emporium Mall,8.8,630
+SYN098,Member 1,2026-12-10,19:30,19,Thursday,Yango,Standard,Valencia,Gulberg,15.4,1060
+SYN099,Member 1,2026-12-10,13:50,13,Thursday,Yango,Economy,Iqbal Town,DHA Phase 6,17.6,830
+SYN100,Member 1,2026-12-10,20:30,20,Thursday,inDrive,Economy,Thokar Niaz Baig,Model Town,10.8,610
+SYN101,Member 1,2026-12-11,10:50,10,Friday,inDrive,Economy,Johar Town,Liberty Market,8.4,540
+SYN102,Member 1,2026-12-11,07:30,7,Friday,inDrive,Economy,DHA Phase 5,Gulberg,10.1,570
+SYN103,Member 1,2026-12-11,17:20,17,Friday,Yango,Economy,Model Town,Packages Mall,7.5,500
+SYN104,Member 1,2026-12-11,18:40,18,Friday,Yango,Economy,Bahria Town,Johar Town,18.2,880
+SYN105,Member 1,2026-12-11,08:10,8,Friday,Yango,Economy,Liberty Market,Lahore Railway Station,6.3,430
+SYN106,Member 1,2026-12-11,21:10,21,Friday,inDrive,Standard,Wapda Town,MM Alam Road,12.8,740
+SYN107,Member 1,2026-12-11,17:00,17,Friday,inDrive,Standard,Garden Town,Emporium Mall,9.3,680
+SYN108,Member 1,2026-12-11,17:50,17,Friday,inDrive,Standard,Valencia,Gulberg,15.7,1010
+SYN109,Member 1,2026-12-11,17:50,17,Friday,Yango,Standard,Iqbal Town,DHA Phase 6,17.3,1120
+SYN110,Member 1,2026-12-11,21:20,21,Friday,Yango,Standard,Thokar Niaz Baig,Model Town,10.4,680
+SYN111,Member 1,2026-12-12,20:10,20,Saturday,Yango,Standard,Johar Town,Liberty Market,9,550
+SYN112,Member 1,2026-12-12,19:50,19,Saturday,inDrive,Standard,DHA Phase 5,Gulberg,10.7,650
+SYN113,Member 1,2026-12-12,09:00,9,Saturday,inDrive,Economy,Model Town,Packages Mall,7.8,490
+SYN114,Member 1,2026-12-12,17:30,17,Saturday,inDrive,Economy,Bahria Town,Johar Town,18.1,940
+SYN115,Member 1,2026-12-12,16:00,16,Saturday,Yango,Economy,Liberty Market,Lahore Railway Station,6.9,370
+SYN116,Member 1,2026-12-12,19:40,19,Saturday,Yango,Economy,Wapda Town,MM Alam Road,12.9,720
+SYN117,Member 1,2026-12-12,13:00,13,Saturday,Yango,Economy,Garden Town,Emporium Mall,9.1,460
+SYN118,Member 1,2026-12-12,13:50,13,Saturday,inDrive,Economy,Valencia,Gulberg,15.2,760
+SYN119,Member 1,2026-12-12,10:00,10,Saturday,inDrive,Economy,Iqbal Town,DHA Phase 6,16.8,650
+SYN120,Member 1,2026-12-12,12:40,12,Saturday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.6,630
+SYN121,Member 1,2026-12-13,13:00,13,Sunday,Yango,Standard,Johar Town,Liberty Market,8.8,560
+SYN122,Member 1,2026-12-13,18:30,18,Sunday,Yango,Standard,DHA Phase 5,Gulberg,9.9,650
+SYN123,Member 1,2026-12-13,08:10,8,Sunday,Yango,Standard,Model Town,Packages Mall,7.4,590
+SYN124,Member 1,2026-12-13,07:50,7,Sunday,inDrive,Standard,Bahria Town,Johar Town,18.6,1050
+SYN125,Member 1,2026-12-13,17:50,17,Sunday,inDrive,Standard,Liberty Market,Lahore Railway Station,6.8,490
+SYN126,Member 1,2026-12-13,15:50,15,Sunday,inDrive,Standard,Wapda Town,MM Alam Road,13.7,730
+SYN127,Member 1,2026-12-13,19:30,19,Sunday,Yango,Economy,Garden Town,Emporium Mall,9.1,560
+SYN128,Member 1,2026-12-13,13:20,13,Sunday,Yango,Economy,Valencia,Gulberg,15.5,770
+SYN129,Member 1,2026-12-13,17:30,17,Sunday,Yango,Economy,Iqbal Town,DHA Phase 6,17,940
+SYN130,Member 1,2026-12-13,15:50,15,Sunday,inDrive,Economy,Thokar Niaz Baig,Model Town,10.4,600
+SYN131,Member 1,2026-12-14,20:30,20,Monday,inDrive,Economy,Johar Town,Liberty Market,8,450
+SYN132,Member 1,2026-12-14,16:00,16,Monday,inDrive,Economy,DHA Phase 5,Gulberg,10.5,570
+SYN133,Member 1,2026-12-14,20:20,20,Monday,Yango,Economy,Model Town,Packages Mall,7.1,450
+SYN134,Member 1,2026-12-14,12:00,12,Monday,Yango,Standard,Bahria Town,Johar Town,18,950
+SYN135,Member 1,2026-12-14,18:50,18,Monday,Yango,Standard,Liberty Market,Lahore Railway Station,6.4,440
+SYN136,Member 1,2026-12-14,09:10,9,Monday,inDrive,Standard,Wapda Town,MM Alam Road,12.8,830
+SYN137,Member 1,2026-12-14,08:50,8,Monday,inDrive,Standard,Garden Town,Emporium Mall,9.3,580
+SYN138,Member 1,2026-12-14,08:10,8,Monday,inDrive,Standard,Valencia,Gulberg,15.3,980
+SYN139,Member 1,2026-12-14,21:30,21,Monday,Yango,Standard,Iqbal Town,DHA Phase 6,17.2,1060
+SYN140,Member 1,2026-12-14,18:20,18,Monday,Yango,Standard,Thokar Niaz Baig,Model Town,11,720
+SYN141,Member 1,2026-12-15,20:40,20,Tuesday,Yango,Economy,Johar Town,Liberty Market,7.7,450
+SYN142,Member 1,2026-12-15,12:00,12,Tuesday,inDrive,Economy,DHA Phase 5,Gulberg,10.7,550
+SYN143,Member 1,2026-12-15,21:30,21,Tuesday,inDrive,Economy,Model Town,Packages Mall,6.9,400
+SYN144,Member 1,2026-12-15,18:40,18,Tuesday,inDrive,Economy,Bahria Town,Johar Town,17.7,940
+SYN145,Member 1,2026-12-15,15:30,15,Tuesday,Yango,Economy,Liberty Market,Lahore Railway Station,6.9,420
+SYN146,Member 1,2026-12-15,12:30,12,Tuesday,Yango,Economy,Wapda Town,MM Alam Road,13.1,760
+SYN147,Member 1,2026-12-15,13:50,13,Tuesday,Yango,Economy,Garden Town,Emporium Mall,9.1,540
+SYN148,Member 1,2026-12-15,16:40,16,Tuesday,inDrive,Standard,Valencia,Gulberg,14.9,890
+SYN149,Member 1,2026-12-15,08:20,8,Tuesday,inDrive,Standard,Iqbal Town,DHA Phase 6,16.9,1000
+SYN150,Member 1,2026-12-15,13:10,13,Tuesday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.3,500
+SYN151,Member 2,2026-12-16,21:50,21,Wednesday,Yango,Standard,Johar Town,Liberty Market,8.1,510
+SYN152,Member 2,2026-12-16,15:50,15,Wednesday,Yango,Standard,DHA Phase 5,Gulberg,10.6,640
+SYN153,Member 2,2026-12-16,18:00,18,Wednesday,Yango,Standard,Model Town,Packages Mall,6.6,490
+SYN154,Member 2,2026-12-16,17:20,17,Wednesday,inDrive,Standard,Bahria Town,Johar Town,17.7,1140
+SYN155,Member 2,2026-12-16,15:10,15,Wednesday,inDrive,Economy,Liberty Market,Lahore Railway Station,6.6,370
+SYN156,Member 2,2026-12-16,16:00,16,Wednesday,inDrive,Economy,Wapda Town,MM Alam Road,13.7,640
+SYN157,Member 2,2026-12-16,10:50,10,Wednesday,Yango,Economy,Garden Town,Emporium Mall,8.6,430
+SYN158,Member 2,2026-12-16,15:40,15,Wednesday,Yango,Economy,Valencia,Gulberg,15.5,780
+SYN159,Member 2,2026-12-16,15:40,15,Wednesday,Yango,Economy,Iqbal Town,DHA Phase 6,16.5,770
+SYN160,Member 2,2026-12-16,20:00,20,Wednesday,inDrive,Economy,Thokar Niaz Baig,Model Town,11.1,590
+SYN161,Member 2,2026-12-17,17:00,17,Thursday,inDrive,Economy,Johar Town,Liberty Market,8.6,530
+SYN162,Member 2,2026-12-17,07:30,7,Thursday,inDrive,Standard,DHA Phase 5,Gulberg,10,620
+SYN163,Member 2,2026-12-17,16:00,16,Thursday,Yango,Standard,Model Town,Packages Mall,7.9,510
+SYN164,Member 2,2026-12-17,07:30,7,Thursday,Yango,Standard,Bahria Town,Johar Town,17.6,990
+SYN165,Member 2,2026-12-17,12:20,12,Thursday,Yango,Standard,Liberty Market,Lahore Railway Station,6.5,460
+SYN166,Member 2,2026-12-17,08:00,8,Thursday,inDrive,Standard,Wapda Town,MM Alam Road,13.5,990
+SYN167,Member 2,2026-12-17,13:50,13,Thursday,inDrive,Standard,Garden Town,Emporium Mall,8.5,530
+SYN168,Member 2,2026-12-17,16:30,16,Thursday,inDrive,Standard,Valencia,Gulberg,15.1,760
+SYN169,Member 2,2026-12-17,07:10,7,Thursday,Yango,Economy,Iqbal Town,DHA Phase 6,17.5,800
+SYN170,Member 2,2026-12-17,20:50,20,Thursday,Yango,Economy,Thokar Niaz Baig,Model Town,11.5,580
+SYN171,Member 2,2026-12-18,17:20,17,Friday,Yango,Economy,Johar Town,Liberty Market,8,510
+SYN172,Member 2,2026-12-18,15:10,15,Friday,inDrive,Economy,DHA Phase 5,Gulberg,11.2,590
+SYN173,Member 2,2026-12-18,18:50,18,Friday,inDrive,Economy,Model Town,Packages Mall,7.7,500
+SYN174,Member 2,2026-12-18,18:20,18,Friday,inDrive,Economy,Bahria Town,Johar Town,17.2,940
+SYN175,Member 2,2026-12-18,13:00,13,Friday,Yango,Economy,Liberty Market,Lahore Railway Station,5.9,360
+SYN176,Member 2,2026-12-18,09:00,9,Friday,Yango,Standard,Wapda Town,MM Alam Road,14,880
+SYN177,Member 2,2026-12-18,20:20,20,Friday,Yango,Standard,Garden Town,Emporium Mall,9.3,590
+SYN178,Member 2,2026-12-18,15:20,15,Friday,inDrive,Standard,Valencia,Gulberg,15.7,840
+SYN179,Member 2,2026-12-18,20:30,20,Friday,inDrive,Standard,Iqbal Town,DHA Phase 6,17.1,1010
+SYN180,Member 2,2026-12-18,19:20,19,Friday,inDrive,Standard,Thokar Niaz Baig,Model Town,12.6,830
+SYN181,Member 2,2026-12-19,13:50,13,Saturday,Yango,Standard,Johar Town,Liberty Market,8.2,530
+SYN182,Member 2,2026-12-19,21:00,21,Saturday,Yango,Standard,DHA Phase 5,Gulberg,10.3,570
+SYN183,Member 2,2026-12-19,18:00,18,Saturday,Yango,Economy,Model Town,Packages Mall,6.6,440
+SYN184,Member 2,2026-12-19,21:50,21,Saturday,inDrive,Economy,Bahria Town,Johar Town,18,850
+SYN185,Member 2,2026-12-19,16:20,16,Saturday,inDrive,Economy,Liberty Market,Lahore Railway Station,6.6,410
+SYN186,Member 2,2026-12-19,18:00,18,Saturday,inDrive,Economy,Wapda Town,MM Alam Road,13.3,760
+SYN187,Member 2,2026-12-19,17:30,17,Saturday,Yango,Economy,Garden Town,Emporium Mall,8.2,530
+SYN188,Member 2,2026-12-19,17:40,17,Saturday,Yango,Economy,Valencia,Gulberg,15.1,910
+SYN189,Member 2,2026-12-19,10:20,10,Saturday,Yango,Economy,Iqbal Town,DHA Phase 6,18.1,960
+SYN190,Member 2,2026-12-19,15:20,15,Saturday,inDrive,Standard,Thokar Niaz Baig,Model Town,11.3,600
+SYN191,Member 2,2026-12-20,13:40,13,Sunday,inDrive,Standard,Johar Town,Liberty Market,7.5,450
+SYN192,Member 2,2026-12-20,18:10,18,Sunday,inDrive,Standard,DHA Phase 5,Gulberg,10.7,700
+SYN193,Member 2,2026-12-20,16:10,16,Sunday,Yango,Standard,Model Town,Packages Mall,8.4,570
+SYN194,Member 2,2026-12-20,16:20,16,Sunday,Yango,Standard,Bahria Town,Johar Town,17.7,1010
+SYN195,Member 2,2026-12-20,08:00,8,Sunday,Yango,Standard,Liberty Market,Lahore Railway Station,6.8,560
+SYN196,Member 2,2026-12-20,09:00,9,Sunday,inDrive,Standard,Wapda Town,MM Alam Road,13.3,850
+SYN197,Member 2,2026-12-20,18:30,18,Sunday,inDrive,Economy,Garden Town,Emporium Mall,9.3,590
+SYN198,Member 2,2026-12-20,08:50,8,Sunday,inDrive,Economy,Valencia,Gulberg,14.4,660
+SYN199,Member 2,2026-12-20,19:40,19,Sunday,Yango,Economy,Iqbal Town,DHA Phase 6,17,870
+SYN200,Member 2,2026-12-20,18:30,18,Sunday,Yango,Economy,Thokar Niaz Baig,Model Town,11.1,650
+SYN201,Member 2,2026-12-21,17:00,17,Monday,Yango,Economy,Johar Town,Liberty Market,8.2,510
+SYN202,Member 2,2026-12-21,16:50,16,Monday,inDrive,Economy,DHA Phase 5,Gulberg,10.2,470
+SYN203,Member 2,2026-12-21,13:50,13,Monday,inDrive,Economy,Model Town,Packages Mall,8.4,440
+SYN204,Member 2,2026-12-21,09:30,9,Monday,inDrive,Standard,Bahria Town,Johar Town,18.5,1070
+SYN205,Member 2,2026-12-21,09:20,9,Monday,Yango,Standard,Liberty Market,Lahore Railway Station,7.2,590
+SYN206,Member 2,2026-12-21,08:20,8,Monday,Yango,Standard,Wapda Town,MM Alam Road,13.5,890
+SYN207,Member 2,2026-12-21,16:50,16,Monday,Yango,Standard,Garden Town,Emporium Mall,9.2,550
+SYN208,Member 2,2026-12-21,19:20,19,Monday,inDrive,Standard,Valencia,Gulberg,15.2,1030
+SYN209,Member 2,2026-12-21,15:30,15,Monday,inDrive,Standard,Iqbal Town,DHA Phase 6,17.5,990
+SYN210,Member 2,2026-12-21,07:20,7,Monday,inDrive,Standard,Thokar Niaz Baig,Model Town,11.2,730
+SYN211,Member 2,2026-12-22,09:40,9,Tuesday,Yango,Economy,Johar Town,Liberty Market,8.2,520
+SYN212,Member 2,2026-12-22,18:10,18,Tuesday,Yango,Economy,DHA Phase 5,Gulberg,10.9,640
+SYN213,Member 2,2026-12-22,18:40,18,Tuesday,Yango,Economy,Model Town,Packages Mall,6.7,460
+SYN214,Member 2,2026-12-22,19:40,19,Tuesday,inDrive,Economy,Bahria Town,Johar Town,17.7,940
+SYN215,Member 2,2026-12-22,16:20,16,Tuesday,inDrive,Economy,Liberty Market,Lahore Railway Station,6.1,310
+SYN216,Member 2,2026-12-22,10:00,10,Tuesday,inDrive,Economy,Wapda Town,MM Alam Road,12.4,620
+SYN217,Member 2,2026-12-22,12:50,12,Tuesday,Yango,Economy,Garden Town,Emporium Mall,9.3,560
+SYN218,Member 2,2026-12-22,13:40,13,Tuesday,Yango,Standard,Valencia,Gulberg,14.6,980
+SYN219,Member 2,2026-12-22,07:20,7,Tuesday,Yango,Standard,Iqbal Town,DHA Phase 6,18.3,1090
+SYN220,Member 2,2026-12-22,12:20,12,Tuesday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.9,710
+SYN221,Member 2,2026-12-23,08:00,8,Wednesday,inDrive,Standard,Johar Town,Liberty Market,8.5,630
+SYN222,Member 2,2026-12-23,21:00,21,Wednesday,inDrive,Standard,DHA Phase 5,Gulberg,9.9,640
+SYN223,Member 2,2026-12-23,13:10,13,Wednesday,Yango,Standard,Model Town,Packages Mall,6.8,400
+SYN224,Member 2,2026-12-23,16:10,16,Wednesday,Yango,Standard,Bahria Town,Johar Town,18,1120
+SYN225,Member 2,2026-12-23,08:50,8,Wednesday,Yango,Economy,Liberty Market,Lahore Railway Station,7.2,430
+SYN226,Member 2,2026-12-23,07:00,7,Wednesday,inDrive,Economy,Wapda Town,MM Alam Road,13.5,710
+SYN227,Member 2,2026-12-23,10:00,10,Wednesday,inDrive,Economy,Garden Town,Emporium Mall,9.7,480
+SYN228,Member 2,2026-12-23,17:20,17,Wednesday,inDrive,Economy,Valencia,Gulberg,15.4,980
+SYN229,Member 2,2026-12-23,21:50,21,Wednesday,Yango,Economy,Iqbal Town,DHA Phase 6,17.2,870
+SYN230,Member 2,2026-12-23,10:40,10,Wednesday,Yango,Economy,Thokar Niaz Baig,Model Town,10.7,560
+SYN231,Member 2,2026-12-24,20:40,20,Thursday,Yango,Economy,Johar Town,Liberty Market,9,520
+SYN232,Member 2,2026-12-24,12:10,12,Thursday,inDrive,Standard,DHA Phase 5,Gulberg,10.7,670
+SYN233,Member 2,2026-12-24,16:40,16,Thursday,inDrive,Standard,Model Town,Packages Mall,7.4,440
+SYN234,Member 2,2026-12-24,07:10,7,Thursday,inDrive,Standard,Bahria Town,Johar Town,17.6,990
+SYN235,Member 2,2026-12-24,13:30,13,Thursday,Yango,Standard,Liberty Market,Lahore Railway Station,6.6,470
+SYN236,Member 2,2026-12-24,16:00,16,Thursday,Yango,Standard,Wapda Town,MM Alam Road,13,840
+SYN237,Member 2,2026-12-24,07:00,7,Thursday,Yango,Standard,Garden Town,Emporium Mall,9.6,600
+SYN238,Member 2,2026-12-24,09:50,9,Thursday,inDrive,Standard,Valencia,Gulberg,15.1,960
+SYN239,Member 2,2026-12-24,10:40,10,Thursday,inDrive,Economy,Iqbal Town,DHA Phase 6,18,830
+SYN240,Member 2,2026-12-24,12:50,12,Thursday,inDrive,Economy,Thokar Niaz Baig,Model Town,11.3,490
+SYN241,Member 2,2026-12-25,20:30,20,Friday,Yango,Economy,Johar Town,Liberty Market,8.9,540
+SYN242,Member 2,2026-12-25,10:10,10,Friday,Yango,Economy,DHA Phase 5,Gulberg,10,510
+SYN243,Member 2,2026-12-25,09:00,9,Friday,Yango,Economy,Model Town,Packages Mall,6.8,460
+SYN244,Member 2,2026-12-25,16:10,16,Friday,inDrive,Economy,Bahria Town,Johar Town,17.9,910
+SYN245,Member 2,2026-12-25,17:50,17,Friday,inDrive,Economy,Liberty Market,Lahore Railway Station,7.5,440
+SYN246,Member 2,2026-12-25,09:40,9,Friday,inDrive,Standard,Wapda Town,MM Alam Road,13.5,870
+SYN247,Member 2,2026-12-25,15:50,15,Friday,Yango,Standard,Garden Town,Emporium Mall,9.4,590
+SYN248,Member 2,2026-12-25,12:20,12,Friday,Yango,Standard,Valencia,Gulberg,15.7,910
+SYN249,Member 2,2026-12-25,08:30,8,Friday,Yango,Standard,Iqbal Town,DHA Phase 6,17.6,1130
+SYN250,Member 2,2026-12-25,12:30,12,Friday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.5,600
+SYN251,Member 2,2026-12-26,19:30,19,Saturday,inDrive,Standard,Johar Town,Liberty Market,8.4,560
+SYN252,Member 2,2026-12-26,19:40,19,Saturday,inDrive,Standard,DHA Phase 5,Gulberg,10.8,760
+SYN253,Member 2,2026-12-26,12:30,12,Saturday,Yango,Economy,Model Town,Packages Mall,7.7,500
+SYN254,Member 2,2026-12-26,16:50,16,Saturday,Yango,Economy,Bahria Town,Johar Town,17.6,1000
+SYN255,Member 2,2026-12-26,07:00,7,Saturday,Yango,Economy,Liberty Market,Lahore Railway Station,7.3,490
+SYN256,Member 2,2026-12-26,07:10,7,Saturday,inDrive,Economy,Wapda Town,MM Alam Road,13.2,660
+SYN257,Member 2,2026-12-26,18:40,18,Saturday,inDrive,Economy,Garden Town,Emporium Mall,9.2,580
+SYN258,Member 2,2026-12-26,13:20,13,Saturday,inDrive,Economy,Valencia,Gulberg,16,750
+SYN259,Member 2,2026-12-26,16:40,16,Saturday,Yango,Economy,Iqbal Town,DHA Phase 6,18.5,890
+SYN260,Member 2,2026-12-26,21:50,21,Saturday,Yango,Standard,Thokar Niaz Baig,Model Town,10.2,560
+SYN261,Member 2,2026-12-27,17:50,17,Sunday,Yango,Standard,Johar Town,Liberty Market,8,550
+SYN262,Member 2,2026-12-27,19:40,19,Sunday,inDrive,Standard,DHA Phase 5,Gulberg,11,720
+SYN263,Member 2,2026-12-27,12:50,12,Sunday,inDrive,Standard,Model Town,Packages Mall,7.8,470
+SYN264,Member 2,2026-12-27,16:10,16,Sunday,inDrive,Standard,Bahria Town,Johar Town,16.9,850
+SYN265,Member 2,2026-12-27,10:00,10,Sunday,Yango,Standard,Liberty Market,Lahore Railway Station,7.3,440
+SYN266,Member 2,2026-12-27,09:40,9,Sunday,Yango,Standard,Wapda Town,MM Alam Road,13.8,860
+SYN267,Member 2,2026-12-27,21:20,21,Sunday,Yango,Economy,Garden Town,Emporium Mall,9.6,580
+SYN268,Member 2,2026-12-27,15:50,15,Sunday,inDrive,Economy,Valencia,Gulberg,15.5,720
+SYN269,Member 2,2026-12-27,08:40,8,Sunday,inDrive,Economy,Iqbal Town,DHA Phase 6,17.2,910
+SYN270,Member 2,2026-12-27,16:40,16,Sunday,inDrive,Economy,Thokar Niaz Baig,Model Town,10.7,550
+SYN271,Member 2,2026-12-28,10:00,10,Monday,Yango,Economy,Johar Town,Liberty Market,8.7,560
+SYN272,Member 2,2026-12-28,21:40,21,Monday,Yango,Economy,DHA Phase 5,Gulberg,10.1,550
+SYN273,Member 2,2026-12-28,07:40,7,Monday,Yango,Economy,Model Town,Packages Mall,8,450
+SYN274,Member 2,2026-12-28,13:50,13,Monday,inDrive,Standard,Bahria Town,Johar Town,18.3,900
+SYN275,Member 2,2026-12-28,09:10,9,Monday,inDrive,Standard,Liberty Market,Lahore Railway Station,6.6,500
+SYN276,Member 2,2026-12-28,09:50,9,Monday,inDrive,Standard,Wapda Town,MM Alam Road,13.4,780
+SYN277,Member 2,2026-12-28,10:50,10,Monday,Yango,Standard,Garden Town,Emporium Mall,9.2,550
+SYN278,Member 2,2026-12-28,09:40,9,Monday,Yango,Standard,Valencia,Gulberg,15.4,960
+SYN279,Member 2,2026-12-28,16:30,16,Monday,Yango,Standard,Iqbal Town,DHA Phase 6,17.7,970
+SYN280,Member 2,2026-12-28,16:40,16,Monday,inDrive,Standard,Thokar Niaz Baig,Model Town,10.6,580
+SYN281,Member 2,2026-12-29,21:50,21,Tuesday,inDrive,Economy,Johar Town,Liberty Market,8.6,470
+SYN282,Member 2,2026-12-29,18:00,18,Tuesday,inDrive,Economy,DHA Phase 5,Gulberg,9.3,550
+SYN283,Member 2,2026-12-29,19:10,19,Tuesday,Yango,Economy,Model Town,Packages Mall,7.7,530
+SYN284,Member 2,2026-12-29,12:10,12,Tuesday,Yango,Economy,Bahria Town,Johar Town,18.1,940
+SYN285,Member 2,2026-12-29,17:00,17,Tuesday,Yango,Economy,Liberty Market,Lahore Railway Station,6.1,450
+SYN286,Member 2,2026-12-29,16:50,16,Tuesday,inDrive,Economy,Wapda Town,MM Alam Road,12.5,690
+SYN287,Member 2,2026-12-29,10:40,10,Tuesday,inDrive,Economy,Garden Town,Emporium Mall,9.6,440
+SYN288,Member 2,2026-12-29,09:20,9,Tuesday,inDrive,Standard,Valencia,Gulberg,14.8,820
+SYN289,Member 2,2026-12-29,15:10,15,Tuesday,Yango,Standard,Iqbal Town,DHA Phase 6,17.3,1080
+SYN290,Member 2,2026-12-29,10:20,10,Tuesday,Yango,Standard,Thokar Niaz Baig,Model Town,11.1,660
+SYN291,Member 2,2026-12-30,21:30,21,Wednesday,Yango,Standard,Johar Town,Liberty Market,9,530
+SYN292,Member 2,2026-12-30,21:40,21,Wednesday,inDrive,Standard,DHA Phase 5,Gulberg,10.1,650
+SYN293,Member 2,2026-12-30,17:20,17,Wednesday,inDrive,Standard,Model Town,Packages Mall,8,560
+SYN294,Member 2,2026-12-30,19:50,19,Wednesday,inDrive,Standard,Bahria Town,Johar Town,18.4,1240
+SYN295,Member 2,2026-12-30,16:40,16,Wednesday,Yango,Economy,Liberty Market,Lahore Railway Station,6.8,450
+SYN296,Member 2,2026-12-30,12:50,12,Wednesday,Yango,Economy,Wapda Town,MM Alam Road,12.7,640
+SYN297,Member 2,2026-12-30,13:10,13,Wednesday,Yango,Economy,Garden Town,Emporium Mall,8.9,500
+SYN298,Member 2,2026-12-30,09:00,9,Wednesday,inDrive,Economy,Valencia,Gulberg,15.7,780
+SYN299,Member 2,2026-12-30,07:50,7,Wednesday,inDrive,Economy,Iqbal Town,DHA Phase 6,16.9,930
+SYN300,Member 2,2026-12-30,15:10,15,Wednesday,inDrive,Economy,Thokar Niaz Baig,Model Town,11.3,530
